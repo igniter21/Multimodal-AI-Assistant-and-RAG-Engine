@@ -1,0 +1,11 @@
+[GPU] CUDA available: True
+[GPU] Device: NVIDIA GeForce RTX 3050 Laptop GPU
+[GPU] VRAM: 4.0 GB
+[Whisper] Loading on: cuda (float16)
+[LLM] Using local Ollama model: llama3.2
+[OCR] Initializing EasyOCR Reader (gpu=True)...
+[OCR] EasyOCR Reader initialized.
+INFO:     127.0.0.1:62535 - "GET /config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50996 - "GET /config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49774 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49774 - "GET /favicon.ico HTTP/1.1" 404 Not Found

@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* ═══════════════════════════════════════════
+   Apple VisionOS Design System
+   ═══════════════════════════════════════════ */
+
+:root {
+  /* ── Core ── */
+  --bg-space: #000000;
+
+  /* ── VisionOS Glass Material ── */
+  --glass-material: rgba(243, 243, 248, 0.12);
+  --glass-material-thick: rgba(243, 243, 248, 0.18);
+  --glass-material-thin: rgba(243, 243, 248, 0.07);
+  --glass-material-hover: rgba(243, 243, 248, 0.22);
+  --glass-border: rgba(255, 255, 255, 0.15);
+  --glass-border-light: rgba(255, 255, 255, 0.08);
+  --glass-blur: blur(60px) saturate(190%);
+  --glass-inner-glow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+
+  /* ── Accent ── */
+  --accent: #0A84FF;
+  --accent-hover: #409CFF;
+  --accent-muted: rgba(10, 132, 255, 0.18);
+  --accent-glow: rgba(10, 132, 255, 0.12);
+  --purple: #BF5AF2;
+  --purple-muted: rgba(191, 90, 242, 0.15);
+  --green: #30D158;
+  --green-muted: rgba(48, 209, 88, 0.15);
+  --red: #FF453A;
+  --red-muted: rgba(255, 69, 58, 0.15);
+
+  /* ── Text ── */
+  --label-primary: rgba(255, 255, 255, 0.92);
+  --label-secondary: rgba(255, 255, 255, 0.60);
+  --label-tertiary: rgba(255, 255, 255, 0.35);
+  --label-quaternary: rgba(255, 255, 255, 0.18);
+
+  /* ── Radii ── */
+  --r-sm: 10px;
+  --r-md: 14px;
+  --r-lg: 22px;
+  --r-xl: 28px;
+  --r-window: 36px;
+  --r-pill: 9999px;
+
+  /* ── Shadows ── */
+  --shadow-window: 0 20px 60px rgba(0, 0, 0, 0.45), 0 0 0 0.5px rgba(255, 255, 255, 0.12);
+  --shadow-card: 0 4px 16px rgba(0, 0, 0, 0.2);
+  --shadow-float: 0 12px 40px rgba(0, 0, 0, 0.35), 0 0 0 0.5px rgba(255, 255, 255, 0.1);
+
+  /* ── Motion ── */
+  --ease: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* ── Reset ── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  height: 100% !important;
+  background: #000 !important;
+  overflow: hidden !important;
+}
+
+body {
+  height: 100% !important;
+  background: #000 !important;
+  color: var(--label-primary) !important;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow: hidden !important;
+}
+
+/* ── Scrollbars ── */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.1) transparent;
+}
+
+::selection {
+  background: rgba(10, 132, 255, 0.35);
+  color: #fff;
+}
+
+input[type="file"] {
+  display: none !important;
+}
+
+/* ═══════════════════════════════════════════
+   Keyframes
+   ═══════════════════════════════════════════ */
+
+@keyframes vos-float-in {
+  from { opacity: 0; transform: translateY(16px) scale(0.96); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes vos-fade-up {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes vos-slide-in {
+  from { opacity: 0; transform: translateX(-12px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes vos-breathe {
+  0%, 100% { opacity: 0.5; }
+  50% { opacity: 1; }
+}
+
+@keyframes vos-dot-pulse {
+  0%, 80%, 100% { transform: scale(0.6); opacity: 0.3; }
+  40% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes vos-gradient-shift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes vos-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes vos-scan {
+  0% { top: 0%; }
+  100% { top: 100%; }
+}
